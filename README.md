@@ -109,6 +109,8 @@ docker run -p 8000:8000 -e GROQ_API_KEY=your_key -e CORS_ORIGINS=http://localhos
 
 ---
 
+##Live link-"https://frontend-psi-vert-34.vercel.app/"
+
 ## Security Checklist
 
 - `.env`, `*.db`, `uploads/`, `.venv/`, and `node_modules/` are all excluded via `.gitignore` and `.dockerignore`.
