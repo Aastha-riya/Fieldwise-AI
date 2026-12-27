@@ -1,0 +1,6 @@
+export { default as Dashboard } from './Dashboard'
+export { default as TaskWorkspace } from './TaskWorkspace'
+export { default as EvidenceCentre } from './EvidenceCentre'
+export { default as AICopilot } from './AICopilot'
+export { default as ValidationCentre } from './ValidationCentre'
+export { default as ReportCentre } from './ReportCentre'

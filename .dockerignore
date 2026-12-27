@@ -1,0 +1,38 @@
+# Secrets & local env — NEVER bake into Docker images
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Local virtualenvs & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+
+# Node artifacts (rebuilt cleanly inside Docker Stage 1)
+frontend/node_modules/
+frontend/dist/
+
+# Local DB & user uploads
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+uploads/
+backend/uploads/
+dossiers/
+
+# Tests & docs/git metadata
+backend/tests/
+.git/
+.gitignore
+*.md
+*.log
+.DS_Store
+Thumbs.db
